@@ -28,7 +28,7 @@ Jogo da Velha para dois jogadores no terminal, feito para a AV1 da disciplina Ba
 Com o GCC instalado:
 
 ```
-gcc jogo_da_velha.c -o JogoDaVelha
+gcc jogo_da_velha.c -o jogo_da_velha
 ```
 
 ## Conceitos aplicados
