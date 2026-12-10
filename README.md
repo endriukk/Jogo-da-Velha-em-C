@@ -1,6 +1,6 @@
 # Jogo da Velha em C
 
-Jogo da Velha para dois jogadores no terminal, feito para a AV1 da disciplina Bases de Programação, com o professor Jailson José (UniJorge).
+Jogo da Velha para dois jogadores no terminal, feito para a AV1 da disciplina Bases de Programação, com o professor Jailson José (Unijorge).
 
 ## Funcionalidades
 
