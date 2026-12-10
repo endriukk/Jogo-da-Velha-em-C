@@ -37,6 +37,8 @@ Matrizes, funções, estruturas condicionais e de repetição, operadores e vali
 
 ## Equipe
 
-- Êndrio
-- Nome do integrante
-- Nome do integrante
+- Êndrio Pedra
+- Marcos Vinícius
+- Matheus Pugas
+- Pedro Lucca
+- Gustavo Lima
