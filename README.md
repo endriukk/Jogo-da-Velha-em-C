@@ -11,7 +11,7 @@ Jogo da Velha para dois jogadores no terminal, feito para a AV1 da disciplina Ba
 
 ## Como jogar (Windows)
 
-1. Baixe o `JogoDaVelha.exe` na área **Releases** deste repositório.
+1. Baixe o `jogo_da_velha.exe` na área **Releases** deste repositório.
 2. Dê dois cliques no arquivo.
 3. Na sua vez, digite o número da posição (1 a 9) e aperte Enter.
 
